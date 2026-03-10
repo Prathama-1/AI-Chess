@@ -1,0 +1,5 @@
+{
+  "name": "Checkmate Voice",
+  "description": "A professional voice-controlled chess assistant designed for accessibility, allowing users to play chess using natural language commands.",
+  "requestFramePermissions": ["microphone"]
+}
